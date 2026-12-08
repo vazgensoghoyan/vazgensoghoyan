@@ -29,7 +29,7 @@ I previously worked on embedded software in the Yandex Smart Devices team, inclu
 
 ## Tools I use
 
-C/C++ · Rust · Go · Java · Linux · CMake · Python · Git · Docker
+C/C++ · Rust · Go · Linux · CMake · Python · Git
 
 ## Contact
 
